@@ -1,0 +1,10 @@
+.navbar-nav .nav-link.active {
+  color : red;
+}
+
+/* ul {
+  display: flex;
+  gap: 2em;
+  list-style: none;
+} */
+

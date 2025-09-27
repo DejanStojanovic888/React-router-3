@@ -1,0 +1,16 @@
+[
+  {
+    "id": "38476",
+    "name": "Danilo",
+    "email": "danilo@example.com",
+    "phone": "11-22-33",
+    "city": "Beograd"
+  },
+  {
+    "id": "48476",
+    "name": "Jovan",
+    "email": "jovan@example.com",
+    "phone": "33-44-55",
+    "city": "Sarajevo"
+  }
+]
